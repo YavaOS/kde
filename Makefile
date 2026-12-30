@@ -1,6 +1,6 @@
 PREFIX ?= /usr
 IGNORE ?=
-THEMES ?= aurorae color-schemes konsole Kvantum plasma wallpapers
+THEMES ?= color-schemes konsole plasma wallpapers
 
 # excludes IGNORE from THEMES list
 THEMES := $(filter-out $(IGNORE), $(THEMES))
@@ -12,12 +12,10 @@ install:
 	cp -R $(THEMES) $(DESTDIR)$(PREFIX)/share
 
 uninstall:
-	-rm -rf $(DESTDIR)$(PREFIX)/share/aurorae/themes/Ainyava
-	-rm -r  $(DESTDIR)$(PREFIX)/share/color-schemes/Ainyava.colors
-	-rm -r  $(DESTDIR)$(PREFIX)/share/konsole/Ainyava.colorscheme
-	-rm -rf $(DESTDIR)$(PREFIX)/share/Kvantum/Ainyava
-	-rm -rf $(DESTDIR)$(PREFIX)/share/plasma/desktoptheme/Ainyava
-	-rm -rf $(DESTDIR)$(PREFIX)/share/plasma/look-and-feel/Ainyava
+	-rm -f $(DESTDIR)$(PREFIX)/share/color-schemes/CatppuccinMocha.colors
+	-rm -f $(DESTDIR)$(PREFIX)/share/konsole/CatppuccinMocha.colorscheme
+	-rm -f $(DESTDIR)$(PREFIX)/share/konsole/CatppuccinMocha.profile
+	-rm -rf $(DESTDIR)$(PREFIX)/share/plasma/look-and-feel/org.yavalinux.catppuccinmocha
 	-rm -rf $(DESTDIR)$(PREFIX)/share/wallpapers/Ainyava
 
 _get_version:

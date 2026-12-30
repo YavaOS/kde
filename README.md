@@ -1,6 +1,3 @@
-# Ainyava-KDE
-![screenshot](screenshot.jpg)
+# Catppuccin Mocha for KDE
 
-### How to use
-- Install `make` based on your distro.
-- Install the themes: `make install`
+Run `make install` and select Catppuccin Mocha in Plasma Global Theme and Konsole Profiles.
