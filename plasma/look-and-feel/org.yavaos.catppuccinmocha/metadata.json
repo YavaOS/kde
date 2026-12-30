@@ -1,7 +1,7 @@
 {
     "KPackageStructure": "Plasma/LookAndFeel",
     "KPlugin": {
-        "Id": "org.yavalinux.catppuccinmocha",
+        "Id": "org.yavaos.catppuccinmocha",
         "Name": "Catppuccin Mocha",
         "Description": "Catppuccin Mocha colors for KDE Plasma"
     }

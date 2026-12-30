@@ -15,7 +15,7 @@ uninstall:
 	-rm -f $(DESTDIR)$(PREFIX)/share/color-schemes/CatppuccinMocha.colors
 	-rm -f $(DESTDIR)$(PREFIX)/share/konsole/CatppuccinMocha.colorscheme
 	-rm -f $(DESTDIR)$(PREFIX)/share/konsole/CatppuccinMocha.profile
-	-rm -rf $(DESTDIR)$(PREFIX)/share/plasma/look-and-feel/org.yavalinux.catppuccinmocha
+	-rm -rf $(DESTDIR)$(PREFIX)/share/plasma/look-and-feel/org.yavaos.catppuccinmocha
 	-rm -rf $(DESTDIR)$(PREFIX)/share/wallpapers/Ainyava
 
 _get_version:
